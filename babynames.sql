@@ -178,6 +178,24 @@ select region, sum(births) from (
 	)
 group by region
 ;
+
+-- Number of distinct names in each of the regions.
+with clean_regions as (
+	select 
+	state, 
+	case when region = 'New England' then 'New_England' else region end as region
+	from regions
+	union 
+	select 'MI' as state, 'Midwest' as region
+)
+SELECT
+    r.region,
+    COUNT(DISTINCT n.name) AS distinct_name_count
+FROM names n
+INNER JOIN clean_regions r
+    ON n.state = r.state
+GROUP BY r.region
+ORDER BY distinct_name_count DESC;
 	
 -- 3 most popular girl names and 3 most popular boy names in each region
 select * from (
