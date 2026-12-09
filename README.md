@@ -51,6 +51,11 @@ The accompanying `baby_names_db_data_dictionary.csv` documents the fields in bot
 - `babynames.sql` — SQL queries covering the project objectives.
 - `baby_names_db_data_dictionary.csv` — Field definitions for the source tables.
 
+## Results
+- Most popular name for boys is Michael, for girls it's Jessica (also 5th overall).
+- In the 2000s, the most popular boy name is Jacob, for girls it's Emily.
+- The region with the most distinct names is the Pacific, with 15,656 distinct names. 
+
 ## Project Context
 
 Completed as a guided project from Maven Analytics to practice advanced SQL querying and analytical problem-solving using baby name data.
